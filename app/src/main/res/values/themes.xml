@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PantauAnak" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2D6CDF</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#0E1116</item>
+        <item name="android:navigationBarColor">#0E1116</item>
+    </style>
+</resources>

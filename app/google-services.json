@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "485867827531",
+    "project_id": "pantau-anak-c88a4",
+    "storage_bucket": "pantau-anak-c88a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485867827531:android:a0ba673522c82a882ff8ce",
+        "android_client_info": {
+          "package_name": "com.pantau.anak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC661QyTekjawhroAi12QYD2bHNkrMV8vY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
